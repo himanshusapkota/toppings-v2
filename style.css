@@ -158,3 +158,76 @@ h2 {
   font-size: 0.8em;
   text-align: center;
 }
+
+
+.floating-boba {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.boba {
+  position: absolute;
+  width: 115px;
+  height: auto;
+  opacity: 0.85;
+  animation: cloud-float 6s ease-in-out infinite alternate;
+}
+
+.boba-one {
+  top: 18%;
+  left: 3%;
+  animation-delay: 0s;
+}
+
+.boba-two {
+  top: 32%;
+  right: 3%;
+  width: 95px;
+  animation-delay: 1.5s;
+}
+
+.boba-three {
+  bottom: 12%;
+  left: 8%;
+  width: 105px;
+  animation-delay: 2s;
+}
+
+.boba-four {
+  bottom: 18%;
+  right: 7%;
+  width: 125px;
+  animation-delay: 0.8s;
+}
+
+@keyframes cloud-float {
+  0% {
+    transform: translate(0, -10px) rotate(-6deg);
+  }
+
+  50% {
+    transform: translate(12px, 5px) rotate(3deg);
+  }
+
+  100% {
+    transform: translate(-8px, 12px) rotate(6deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .boba {
+    width: 65px;
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boba {
+    animation: none;
+  }
+}
+
+
